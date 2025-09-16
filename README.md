@@ -18,5 +18,8 @@ Este projeto foi desenvolvido como **estudo prático de UX/UI**, com foco em:
 - Navegação intuitiva  
 - Redução da curva de aprendizado para usuários iniciantes  
 
+## 🎨 Protótipo no Figma
+🔗 [Acesse o design no Figma](https://www.figma.com/design/XzbWU2R733DiFErRvyZigC/Vinci-Design?node-id=0-1&p=f&m=draw)  
+
 ---
 ✨ O Vincila mostra como boas práticas de **design e experiência do usuário** podem tornar a edição de imagens acessível a todos.  
